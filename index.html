@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Kids World</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!-- 🌈 WELCOME POPUP -->
+<div id="welcomePopup" class="welcome-popup">
+  <div class="welcome-card">
+    <div class="stars">✨✨✨</div>
+
+    <h1>🌈 Welcome to<br>Happy Kids World!</h1>
+
+    <p>
+      🎈 Play • Learn • Smile <br>
+      🧠 So many fun things inside!
+    </p>
+
+    <button onclick="closeWelcome()">🎉 Let’s Start</button>
+  </div>
+</div>
+
+<!-- Optional Welcome Sound -->
+<audio id="welcomeSound">
+  <source src="sounds/welcome.mp3" type="audio/mpeg">
+</audio>
+
+
+
+<header>
+  <h1>🌤️ Happy Kids World</h1>
+  <p>Play • Learn • Smile</p>
+  
+</header>
+
+<!-- NAVIGATION -->
+<nav>
+   <button onclick="showSection('stories')">📖 Stories</button>
+  <button onclick="showSection('learning')">🧠 Learning</button>
+  <button onclick="showAlphabet()">🔤 Alphabet</button>
+  <button onclick="showSection('colors')">🎨 Colors</button>
+  <button onclick="showSection('fruits')">🍎 Fruits</button>
+  <button onclick="showVegetables()">🥦 Vegetables</button>
+<button onclick="showBirds()">🐦 Birds</button>
+<button onclick="showAnimals()">🐶 Animals</button>
+  <button onclick="showShapes()">🔺 Shapes</button>
+  <button onclick="showSection('months')">📅 Months</button>
+  <button onclick="showSection('weeks')">📆 Week Days</button>
+
+</nav>
+
+<!-- STORIES -->
+<section id="stories" class="active">
+  <h2>Tap a Story 👇</h2>
+  <div class="cards">
+    <div class="card" onclick="openStory('fox')">
+      <h3>🦊 The Kind Fox</h3>
+    </div>
+    <div class="card" onclick="openStory('elephant')">
+      <h3>🐘 The Brave Elephant</h3>
+    </div>
+    <div class="card" onclick="openStory('bird')">
+      <h3>🐦 The Singing Bird</h3>
+    </div>
+  </div>
+</section>
+
+<!-- LEARNING -->
+<section id="learning">
+  <h2>Learning Time 🎉</h2>
+  <div class="learn-box" id="learnBox">Tap a button</div>
+  <div class="learn-buttons">
+    <button onclick="learnLetter()">ABC</button>
+    <button onclick="learnNumber()">123</button>
+    <!-- <button onclick="learnEmoji()">😊</button>
+    <button onclick="learnColor()">🎨 Colors</button>
+    <button onclick="learnFruit()">🍎 Fruits</button>
+    <button onclick="learnVeg()">🥦 Vegetables</button> -->
+  </div>
+</section>
+
+<!-- ALPHABET -->
+<section id="alphabet">
+  <h2>🔤 Learn Alphabets</h2>
+  <div class="alphabet-container" id="alphabetContainer"></div>
+</section>
+
+
+<!-- GAMES -->
+<section id="games">
+  <h2>Guess the Sound 🔊</h2>
+  <div class="game-box">
+    <p id="question">Who says "Moo"?</p>
+    <button onclick="answer('Cow')">🐮 Cow</button>
+    <button onclick="answer('Dog')">🐶 Dog</button>
+    <button onclick="answer('Cat')">🐱 Cat</button>
+    <p id="result"></p>
+  </div>
+</section>
+
+<!-- COLORS -->
+<section id="colors">
+  <h2>🎨 Colors & Shapes</h2>
+  <div class="shapes-container" id="shapesContainer"></div>
+</section>
+
+<!-- FRUITS -->
+<section id="fruits">
+  <h2>🍎 Fruits & Vegetables</h2>
+  <div class="fruits-container" id="fruitsContainer"></div>
+</section>
+
+<!-- NUMBERS -->
+<section id="numbers">
+  <h2>🔢 Numbers</h2>
+  <div class="numbers-container" id="numbersContainer"></div>
+</section>
+
+<!-- Vegetables -->
+
+<section id="vegetables">
+  <h2>🥦 Vegetables</h2>
+  <div class="alphabet-container" id="vegetablesContainer"></div>
+</section>
+
+
+<!-- Birds -->
+
+<section id="birds">
+  <h2>🐦 Birds</h2>
+  <div class="alphabet-container" id="birdsContainer"></div>
+</section>
+
+<!-- Animals -->
+
+<section id="animals">
+  <h2>🐶 Animals</h2>
+  <div class="alphabet-container" id="animalsPicContainer"></div>
+</section>
+
+<!-- Shapes -->
+
+<section id="shapes">
+  <h2>🔺 Shapes</h2>
+  <div class="alphabet-container" id="shapesPicContainer"></div>
+</section>
+
+
+<section id="months">
+  <h2>📅 Months</h2>
+  <div class="months-grid" id="monthsContainer"></div>
+</section>
+
+<section id="weeks">
+  <h2>📆 Days of the Week</h2>
+  <div class="weeks-grid" id="weeksContainer"></div>
+</section>
+
+
+
+<footer>
+  🌈 Made for happy little learners by Jemila
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
